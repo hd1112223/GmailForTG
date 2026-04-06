@@ -1,0 +1,46 @@
+{
+  "admin_ids": [
+    6908091275
+  ],
+  "gmail_list": [
+    "oliviaq517@gmail.com",
+    "methodbyruku1@gmail.com",
+    "iflbd16092@gmail.com",
+    "rukuxatal@gmail.com",
+    "atakrama10@gmail.com",
+    "atakrama13@gmail.com"
+  ],
+  "imap_passwords": {
+    "oliviaq517@gmail.com": "czjdrzoakpbyqxug",
+    "methodbyruku1@gmail.com": "bmcjjgdqjrewmpjw",
+    "iflbd16092@gmail.com": "nzitnvwzrnxshmhd",
+    "rukuxatal@gmail.com": "olqwguzeasthuzzn",
+    "atakrama10@gmail.com": "mnvfskhtzevhnilv",
+    "atakrama13@gmail.com": "zcehdztndsfzlryr"
+  },
+  "force_join": {
+    "enabled": true,
+    "channels": [
+      {
+        "name": "Join করুন",
+        "link": "https://t.me/Lossofbusiness"
+      }
+    ]
+  },
+  "auto_delete": {
+    "user_seconds": 30,
+    "group_seconds": 0
+  },
+  "otp_group": {
+    "enabled": false,
+    "link": "https://t.me/gmailfortg"
+  },
+  "group_bot": {
+    "enabled": true,
+    "token": "8168297825:AAEAz4OiDHWfxfnMrx8N9xqScoSCqoB9efM",
+    "group_id": "-1003743058202",
+    "send_all_mail": true
+  },
+  "blocked_users": [],
+  "sheet_title": "Alias Bot Data"
+}
